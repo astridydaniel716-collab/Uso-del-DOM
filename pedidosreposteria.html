@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sistema de Pedidos de tortas</title>
+  <link rel="stylesheet" href="css/pedidosreposteria.css">
+</head>
+<body>
+ <div class="nav-wrapper container"> 
+             <a href="#!" class="brand-logo">
+             <img src="imagenes/logo-removebg-preview.png" alt="Logo"></a>
+             <h1> Reposteria artesanal</h1>
+            
+              
+                        
+            </div> 
+            </nav>
+  <h2>Realiza tus Pedidos 🎂</h2>
+
+  <div class="contenedor-principal">
+  <label>Tipo de torta:</label>
+  <select id="tipotorta">
+    <option value="chocolate">Chocolate</option>
+    <option value="vainilla">Vainilla</option>
+    <option value="redvelvet">Red Velvet</option>
+    
+  </select>
+  
+  <label>Cantidad:</label>
+  <input type="number" name="cantidad" id="cantidad" placeholder="Agregar cantidad">
+
+  
+
+  <label>Tamaño:</label>
+  <select id="tamanotorta">
+    <option value="pequena">Pequeña</option>
+    <option value="mediana">Mediana</option>
+    <option value="grande">Grande</option>
+  </select>
+  </div>
+
+  
+<button id="agregarBtn"><strong>Agregar producto</strong></button>
+  <button id="calcularBtn"><strong>Calcular Total</strong></button>
+
+  <div id="contenedorResumen" class="contenedor-resumen" style="display: none;">
+  <h2>Resumen del pedido</h2>
+  <ul id="resumenpedido"></ul>
+  <h2 id="totalpedido">Total: $0</h2>
+</div>
+  
+  
+
+  <script src="js/pedidosreposteria.js"></script>
+</body>
+</html>

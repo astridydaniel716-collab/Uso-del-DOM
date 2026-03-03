@@ -1,0 +1,139 @@
+/* Fondo general */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ffe6f0, #fff5f8);
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Título */
+h1 {
+  color: #eb63a7;
+  margin-bottom: 30px;
+  flex: 1; 
+  text-align: center;
+  font-size: 2.5em;
+  font-family: 'Great Vibes', cursive;
+  margin-right: 15%;
+  text-shadow:0 5px 10px rgba(0,0,0,0.3);
+        }
+
+
+/* Labels centrados */
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 15px;
+  font-size: 20px;
+}
+
+/* Select e input centrados */
+select, input {
+  padding: 8px;
+  width: 150px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+/* Contenedor botones */
+button {
+  margin: 20px 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  background-color: #f16aae;
+  color: rgb(7, 7, 7);
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover (cuando pasas el mouse) */
+button:hover {
+  background-color: #b02a6f;
+  transform: scale(1.05);
+}
+
+/* Click (cuando presionas) */
+button:active {
+  transform: scale(0.95);
+  background-color: #c28ea9;
+}
+
+/* Lista del resumen */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+li {
+  background: white;
+  margin: 10px auto;
+  padding: 10px;
+  width: 60%;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Contenedor del resumen */
+.contenedor-resumen {
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    max-width: 700px;
+    width: 90%;
+    text-align: left;
+}
+
+/* Título del resumen */
+.contenedor-resumen h2 {
+    text-align: center;
+    color: #d63384;
+    margin-bottom: 20px;
+}
+
+/* Lista */
+#resumenpedido {
+    list-style: none;
+    padding: 0;
+}
+
+/* Cada producto */
+#resumenpedido li {
+    background: #ffe6f0;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+ div.nav-wrapper.container {
+    max-width: 2000px;
+    padding: 10px;
+    height: 80px;
+    margin-bottom: 10px;
+    margin-top: 20px;
+    display: flex;
+    align-items: center; 
+    justify-content: space-between;
+                
+}
+
+a.brand-logo img {
+    margin-top: 20%;
+    height: 300px;
+    width: auto;
+    margin-left: 40%;
+}
+
+h2 {
+    text-align: center;
+    color: #d63384;
+    margin-bottom: 20px
+}
